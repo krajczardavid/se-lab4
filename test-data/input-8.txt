@@ -1,0 +1,3 @@
+# Create a ship with neither torpedo store working
+GT4500,0,1,0,1
+TORPEDO,ALL # Shoots from both stores, both fail -> FAIL

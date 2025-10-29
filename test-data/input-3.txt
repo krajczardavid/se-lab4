@@ -1,0 +1,6 @@
+# Create a ship with only the primary torpedo store working
+GT4500,2,0,3,1
+TORPEDO,SINGLE # First fire, should be from primary (working) store -> SUCCESS
+TORPEDO,SINGLE # Second fire, should be from secondary (failing) store -> FAIL 
+TORPEDO,SINGLE # Third fire, should be from primary (working) store -> SUCCESS 
+
