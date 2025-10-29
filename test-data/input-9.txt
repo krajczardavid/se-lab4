@@ -1,0 +1,4 @@
+# Create a ship with both torpedo stores loaded, only secondary working
+GT4500,2,0,0,0
+TORPEDO,SINGLE # First fire, shoots from primary store -> SUCCESS
+TORPEDO,SINGLE # First fire, would shoot from secondary store, fails (empty), shoots from primary store -> SUCCESS
