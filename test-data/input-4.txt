@@ -1,0 +1,6 @@
+# Create a ship with both torpedo stores working, primary store loaded with 1, secondary with 10 torpedos
+GT4500,1,0,10,0
+TORPEDO,SINGLE # First fire, 1st shot from primary store -> SUCCESS
+TORPEDO,SINGLE # Second fire, 1st shot from secondary store -> SUCCESS
+TORPEDO,SINGLE # Third fire, would be 2nd shot from primary store (would fail - no more torpedos), falls back to secondary -> SUCCESS
+
